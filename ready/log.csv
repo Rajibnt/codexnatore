@@ -210,3 +210,4 @@ dhaka_datetime,category,topic,source_url,image,layout
 2026-12-12 22:00,engagement,"Manual: Relatable mother sayings vote post",,posts/2026-12-12-2200-maa.jpg,custom-html
 2026-12-12 22:10,engagement,"Manual: Fill-in-the-blank - money cannot buy ___",,posts/2026-12-12-2210-taka.jpg,custom-html
 2026-12-12 22:20,finance,"Manual: Bank interest rates today - policy rate 9.50%, avg deposit 6.09%, lending 11.80% (Sep), 4% spread cap, special loan caps",https://www.ittefaq.com.bd/amp/801423,posts/2026-12-12-2220-bankrate.jpg,custom-html
+2026-12-12 22:30,finance,"Manual: FDR 1-year comparison by bank (NRBC 10.50, Islami 10.00, Midland 9.65, Sonali 8.50, BRAC 7.50, Bank Asia 7.25, City 6.35) with returns on 1 & 5 lakh",https://rates.bd/fixed-deposit-fdr-interest-rate-bangladesh,posts/2026-12-12-2230-fdr.jpg,custom-html
